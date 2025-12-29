@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Now - Breaking News & Latest News| ZORO INNOVATIONS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="left">
+<img src="images/mainlogo.png" alt="logo" >
+        </div>
+
+        <div class="center">
+            <a href="#" class="nav_items" id="ipl" onclick="onNavItemClick('ipl')">IPL</a>
+            <a href="#" class="nav_items" id="finance" onclick="onNavItemClick('finance')">Finance</a>
+            <a href="#" class="nav_items" id="politics" onclick="onNavItemClick('politics')">Politics</a>
+            <a href="#" class="nav_items" id="technology" onclick="onNavItemClick('technology')">Technology</a>
+
+        </div>
+
+        <div class="right">
+            <input type="text" name="search" id="search" placeholder="Search News Articles..." class="search">
+            <input type="submit" value="🔍 Search" class="searchbtn" id="searchbtn">
+
+
+        </div>
+
+    </header>
+    
+    <main>
+<div class="cards-container">
+
+
+</div>
+    </main>
+
+    
+        <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h2>News <span>Now</span></h2>
+            <p>Breaking News & Latest Updates from India and around the world.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">Home</a>
+            <a href="https://zoroinnovations.vercel.app/">About</a>
+            <a href="https://zoroinnovations.vercel.app/">Contact</a>
+            <a href="https://zoroinnovations.vercel.app/">Privacy Policy</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 News Now. Designed & Developed by 
+        <span>ZORO INNOVATIONS</span>
+    </div>
+</footer>
+
+
+
+<template id="templete-card">
+    <div class="card">
+<div class="card-header">
+   <img src="https://picsum.photos/400/200" alt="" srcset="" id="news-img"> 
+</div>
+<div class="card-content">
+<h3 id="news-title">Murder cases dip, zero dacoity reported in 2025: Lucknow police</h3>
+<h6 id="news-source">BBC : 12/29/2025, 2:54:15 AM</h6>
+<p id="news-desc">In 2025, Lucknow Police reported a decline in murder cases and zero dacoity incidents, crediting preventive policing and technology-driven strategies.</p>
+</div>
+</div>
+
+</template>
+    <script src="js/script.js"></script>
+</body>
+</html>
